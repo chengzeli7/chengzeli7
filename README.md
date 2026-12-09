@@ -1,44 +1,36 @@
-# Hi, I'm ChengZe 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="ChengZe" src="./assets/header-light.svg" width="100%" />
+</picture>
 
-Android developer. I build small mobile products, offline-first tools, and practical app experiments that stay useful after the first week — Kotlin apps, utility libraries, clean interfaces, and the occasional TypeScript side project.
+我是承泽，Android 工程师。
 
-[![Email](https://img.shields.io/badge/email-lichengzed%40163.com-1f6feb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lichengzed@163.com)
+平时主业写移动端，业余顺手做两类东西：一是能直接嵌进日常的 **AI 效率工具**，二是断网也能踏实用很多年的 **离线小 App**。不太喜欢大而全的复杂软件，更偏爱打开就能用、顺手、安静、不打扰人的东西。
 
-## 🛠️ Toolbox
+### 在做的东西
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+| 方向 | 项目 | 一句话说明 |
+| :--- | :--- | :--- |
+| **AI & 飞书** | **[feishu-doc-style](https://github.com/chengzeli7/feishu-doc-style)** | 让 AI 写出的飞书文档真的像认真排过版（[公开在线样板](https://fcnb2p55bbb1.feishu.cn/docx/XBgMdvXivokQmVxPs5ic3Q9LnNe)） |
+| **AI & 飞书** | **[feishu-codex-bridge](https://github.com/chengzeli7/feishu-codex-bridge)** | 直接在飞书里遥控本机 Mac 上的 Codex 干活、盯进度、接续任务 |
+| **AI 工作台** | **Z3 Code** `Private` | 基于 T3 Code 持续魔改的私人多模型指挥台，好用的通用能力会陆续拆出来开源 |
+| **离线 App** | **[Bartender · 微醺时刻](https://github.com/chengzeli7/Bartender)** | 离线调酒配方与记录 App，维护中 |
+| **离线 App** | **[Codebook](https://github.com/chengzeli7/Codebook)** | 极简纯离线密码本，不联网、不云同步 |
+| **工具集** | **[Android_Utils](https://github.com/chengzeli7/Android_Utils)** | 写安卓多年攒下来的顺手工具类 |
 
-## 📈 Activity
+<sub>日常主力：Kotlin · Jetpack Compose · Android · TypeScript · Swift · AI Agent Skills</sub>
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chengzeli7/chengzeli7/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chengzeli7/chengzeli7/output/github-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/chengzeli7/chengzeli7/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/chengzeli7/chengzeli7/output/github-snake.svg" />
 </picture>
 
-## 🗂️ Favorite Projects
+---
 
-> A curated tour beyond my pinned repos. Public projects are linked; learning notes and experiments are shown for context.
+下班不写代码的时候：骑摩托、在家折腾几杯鸡尾酒、打羽毛球，偶尔开两局英雄联盟。
 
-### 🤳 Android & Mobile
-
-- **[Codebook](https://github.com/chengzeli7/Codebook)** — offline password book focused on local data, simple flows, and practical daily use
-- **[Bartender](https://github.com/chengzeli7/Bartender)** — offline cocktail data app, maintained as both a product experiment and a craft-interest project
-- **[Android_Utils](https://github.com/chengzeli7/Android_Utils)** — Android utility collection shaped by repeated development needs and reusable snippets
-
-### 💡 Product Experiments
-
-- **[xiaoli-app](https://github.com/chengzeli7/xiaoli-app)** — TypeScript app experiment for exploring lightweight product ideas and interface details
-- **Mobile UX notes** — interface details, state handling, and practical feature delivery patterns from Android work
-
-### 📚 Learning & Practice
-
-- **Android architecture notes** — app structure, state, offline data, and maintainable feature delivery
-- **Cross-platform experiments** — Flutter and TypeScript practice for understanding how product ideas translate outside native Android
-
-### 🏍️ Outside Code
-
-- **Motorcycles** — machines, routes, maintenance, and the feeling of getting better through practice
-- **Cocktails** — recipes, details, and the craft behind a good drink
-- **Badminton** — footwork, timing, and repetition
-- **League of Legends** — strategy, roles, and team decisions under pressure
+交流或闲聊 → [lichengzed@163.com](mailto:lichengzed@163.com)
