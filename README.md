@@ -12,9 +12,9 @@
 
 | 方向 | 项目 | 一句话说明 |
 | :--- | :--- | :--- |
+| **AI 工作台** | **[Z3 Code](https://github.com/chengzeli7/Z3-Code)** | 本地优先、安静省内存的多模型 AI 编程指挥台——一屏收拢 Codex / Claude / Gemini、Linear 任务、PR 进度、额度水表与免账号多机遥控 |
 | **AI & 飞书** | **[feishu-doc-style](https://github.com/chengzeli7/feishu-doc-style)** | 让 AI 写出的飞书文档真的像认真排过版（[公开在线样板](https://fcnb2p55bbb1.feishu.cn/docx/XBgMdvXivokQmVxPs5ic3Q9LnNe)） |
 | **AI & 飞书** | **[feishu-codex-bridge](https://github.com/chengzeli7/feishu-codex-bridge)** | 直接在飞书里遥控本机 Mac 上的 Codex 干活、盯进度、接续任务 |
-| **AI 工作台** | **Z3 Code** `Private` | 基于 T3 Code 持续魔改的私人多模型指挥台，好用的通用能力会陆续拆出来开源 |
 | **离线 App** | **[Bartender · 微醺时刻](https://github.com/chengzeli7/Bartender)** | 离线调酒配方与记录 App，维护中 |
 | **离线 App** | **[Codebook](https://github.com/chengzeli7/Codebook)** | 极简纯离线密码本，不联网、不云同步 |
 | **工具集** | **[Android_Utils](https://github.com/chengzeli7/Android_Utils)** | 写安卓多年攒下来的顺手工具类 |
